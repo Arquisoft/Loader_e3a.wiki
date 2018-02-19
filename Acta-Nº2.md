@@ -1,4 +1,4 @@
-# Participantes:\n
+# Participantes:
 -Álvaro González Carracedo
 -Álvaro Cabrero Barros
 -Jose Luis Bugallo González
