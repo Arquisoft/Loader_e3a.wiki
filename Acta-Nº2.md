@@ -1,9 +1,9 @@
-Participantes:
+# Participantes:\n
 -Álvaro González Carracedo
 -Álvaro Cabrero Barros
 -Jose Luis Bugallo González
 
-Nos reunimos los integrantes del equipo para distribuir las tareas a realizar:
+# Nos reunimos los integrantes del equipo para distribuir las tareas a realizar:
 -Explicacion sobre la ejecucion(AC).
 -Mejorar la presentacion(AG).
 -Cambiar la ubicacion de DDBB(JL).
