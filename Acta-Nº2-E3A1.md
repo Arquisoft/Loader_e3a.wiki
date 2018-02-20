@@ -9,5 +9,5 @@
 * Cambiar la ubicacion de DDBB(JL).
 * Modificar el menu(AG).
 * Cuestiones de seguridad de la DDBB(JL).
-* Implemetnacion de pruebas(AC).
+* Implemetacion de pruebas(AC).
 * Diagramas(Todos).
